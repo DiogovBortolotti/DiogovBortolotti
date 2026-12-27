@@ -20,11 +20,16 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DiogovBortolotti&style=for-the-badge&color=39FF88&label=VISITAS" alt="Visitas no perfil">
+  <img src="https://img.shields.io/github/followers/DiogovBortolotti?style=for-the-badge&logo=github&label=Seguidores&color=39FF88" alt="Seguidores no GitHub">
+</p>
+
 ## Sobre mim
 
-Comecei na programação com projetos pessoais e automações e hoje atuo como Desenvolvedor Pleno no Grupo Lins Ferrão. Sou formado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Java, e trabalho principalmente com Python, Django, SQL e desenvolvimento web.
+Comecei na programação com projetos pessoais e automações e hoje atuo como Desenvolvedor Pleno no Grupo Lins Ferrão. São mais de 10 anos em TI, com passagens por suporte e desenvolvimento até chegar à posição atual. Sou formado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Java, e trabalho principalmente com Python, Django, SQL e desenvolvimento web.
 
-Nos últimos anos venho focando em RAG, automação e integrações com IA, além de sistemas de gestão e ferramentas internas. Também gosto de construir produtos completos, do backend ao frontend.
+Nos últimos anos venho focando em RAG, automação e integrações com IA, além de sistemas de gestão e ferramentas internas. Também gosto de construir produtos completos, do backend ao frontend, e de documentar bem o que entrego.
 
 - Atualmente trabalhando em **Hybrid Capital** e **Utility LP42**
 - Estudando **RAG, MCP e automação com IA**
@@ -71,12 +76,14 @@ Nos últimos anos venho focando em RAG, automação e integrações com IA, alé
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-**Infraestrutura**
+**Infraestrutura e ferramentas**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 **IA e automação**
@@ -84,7 +91,7 @@ Nos últimos anos venho focando em RAG, automação e integrações com IA, alé
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-6D5DF6?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/MCP-6D5DF6?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Automação-2E7D32?style=for-the-badge)
+![Automação](https://img.shields.io/badge/Automação-2E7D32?style=for-the-badge)
 
 ## Projetos em destaque
 
@@ -94,12 +101,22 @@ Nos últimos anos venho focando em RAG, automação e integrações com IA, alé
 | <a href="https://github.com/DiogovBortolotti/utility-lp42-docs"><img src="https://raw.githubusercontent.com/DiogovBortolotti/utility-lp42-docs/main/.portfolio/cover.png" width="300" alt="Utility LP42"></a> | **Utility LP42**<br>Aplicativo, CLI e utilitários para a impressora Elgin L42PRO FULL no Linux e no Windows, com instalação, rede, firmware e desinstalação documentados passo a passo.<br><br>**Stack:** Python, Linux, Windows e rede<br><br><a href="https://diogovbortolotti.github.io/utility-lp42-docs/">Documentação online</a> · <a href="https://github.com/DiogovBortolotti/utility-lp42-docs">Repositório</a> |
 | <a href="https://github.com/DiogovBortolotti/Portfolio"><img src="https://raw.githubusercontent.com/DiogovBortolotti/Portfolio/master/.portfolio/cover.png" width="300" alt="Portfólio"></a> | **Portfólio pessoal**<br>Site de portfólio com projetos carregados ao vivo pela API do GitHub e showcases por projeto na pasta `.portfolio`.<br><br>**Stack:** React, Vite, Tailwind CSS e Framer Motion<br><br><a href="https://portfolio-vert-chi-ot2jijj1sw.vercel.app/">Ver site</a> · <a href="https://github.com/DiogovBortolotti/Portfolio">Repositório</a> |
 
+## Outros projetos
+
+| Projeto | Sobre | Tecnologias |
+|---|---|---|
+| [WorskspaceMcp](https://github.com/DiogovBortolotti/WorskspaceMcp) | Plataforma multi-tenant para workspaces de documentos servidos a agentes compatíveis com MCP, com vault de arquivos, RAG indexado, tools customizadas e projetos em markdown. | MCP, RAG, multi-tenant |
+| [Projeto-POS-APR](https://github.com/DiogovBortolotti/Projeto-POS-APR) | Assistente Pessoal Rotineiro (APR) para idosos, com lembretes de medicamentos, exercícios, rotinas domésticas e boletos. | Java |
+| [MySQL-Cheat-Sheet](https://github.com/DiogovBortolotti/MySQL-Cheat-Sheet) | Guia de consulta rápida de comandos SQL/MySQL com exemplos de DML e outros comandos. | MySQL, SQL |
+| [Repositorio_Pratica](https://github.com/DiogovBortolotti/Repositorio_Pratica) | Repositório de estudos e prática em Python e desenvolvimento backend. | Python |
+| [Django](https://github.com/DiogovBortolotti/Django) | Projeto de estudos com Python, Django, MySQL, Docker, HTML e CSS. | Python, Django, MySQL, Docker |
+
 ## Experiência
 
-| Período | Cargo | Empresa |
-|---|---|---|
-| fev 2025 a atual | Desenvolvedor Pleno | Grupo Lins Ferrão |
-| abr 2023 a jan 2025 | Desenvolvedor Júnior | Grupo Lins Ferrão |
+| Período | Cargo | Empresa | Principais tecnologias |
+|---|---|---|---|
+| fev 2025 a atual | Desenvolvedor Pleno | Grupo Lins Ferrão | Python, SQL, Django, REST APIs, RAG, MongoDB, PostgreSQL, Oracle DB, MySQL, JavaScript, Node.js, Vue.js, LSP |
+| abr 2023 a jan 2025 | Desenvolvedor Júnior | Grupo Lins Ferrão | Python, SQL, Django, LSP |
 
 ## Formação
 
@@ -111,8 +128,17 @@ Nos últimos anos venho focando em RAG, automação e integrações com IA, alé
 ## Estatísticas no GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DiogovBortolotti&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0D10&title_color=39FF88&text_color=E5E7EB&icon_color=39FF88" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiogovBortolotti&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0B0D10&title_color=39FF88&text_color=E5E7EB" alt="Linguagens mais usadas">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DiogovBortolotti&theme=tokyonight" alt="Resumo do GitHub">
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DiogovBortolotti&theme=tokyonight" alt="Estatísticas do GitHub">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DiogovBortolotti&theme=tokyonight" alt="Linguagens mais commitadas">
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DiogovBortolotti&theme=tokyonight" alt="Linguagens por repositório">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DiogovBortolotti&utcOffset=-3&theme=tokyonight" alt="Horário mais produtivo">
 </p>
 
 <p align="center">
