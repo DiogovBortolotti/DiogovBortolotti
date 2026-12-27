@@ -20,11 +20,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DiogovBortolotti&style=for-the-badge&color=39FF88&label=VISITAS" alt="Visitas no perfil">
-  <img src="https://img.shields.io/github/followers/DiogovBortolotti?style=for-the-badge&logo=github&label=Seguidores&color=39FF88" alt="Seguidores no GitHub">
-</p>
-
 ## Sobre mim
 
 Comecei na programação com projetos pessoais e automações e hoje atuo como Desenvolvedor Pleno no Grupo Lins Ferrão. São mais de 10 anos em TI, com passagens por suporte e desenvolvimento até chegar à posição atual. Sou formado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Java, e trabalho principalmente com Python, Django, SQL e desenvolvimento web.
