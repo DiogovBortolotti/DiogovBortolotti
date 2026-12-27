@@ -4,4 +4,4 @@ Repositório de configuração do perfil do GitHub, com apresentação, tecnolog
 
 ## Tags
 
-GitHub, Markdown
+Markdown
