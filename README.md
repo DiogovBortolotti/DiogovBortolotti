@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DiogovBortolotti/Portfolio/master/public/profile.png" width="160" alt="Diogo Vieira Bortolotti">
-</p>
-
 <h1 align="center">Olá, eu sou Diogo Vieira Bortolotti 👋</h1>
 
 <p align="center">
