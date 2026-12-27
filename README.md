@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Desenvolvedor Pleno</b> · Python, Django e automação · RAG e integrações com IA<br/>
-  Grupo Lins Ferrão · Camaquã, RS · Remoto
+  Grupo Lins Ferrão
 </p>
 
 <p align="center">
@@ -29,7 +29,6 @@ Nos últimos anos venho focando em RAG, automação e integrações com IA, alé
 - Atualmente trabalhando em **Hybrid Capital** e **Utility LP42**
 - Estudando **RAG, MCP e automação com IA**
 - Fale comigo sobre **Python, Django, Java, SQL, Vue.js e automação**
-- Camaquã, RS, trabalho remoto
 
 ## Tecnologias
 
